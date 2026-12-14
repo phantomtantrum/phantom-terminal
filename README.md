@@ -22,6 +22,9 @@ git clone https://github.com/phantomtantrum/phantom-terminal ~/.phantom-terminal
 The installer backs up `~/.zshrc` and adds a single line that loads `phantom.zsh`.
 Open a new Terminal window and you're in.
 
+Type `phantom` for every command, `phantom update` to get the latest version
+and `phantom doctor` to check your setup.
+
 Skip modules you don't need by adding this **above** the source line in `~/.zshrc`:
 
 ```zsh
@@ -41,6 +44,7 @@ PHANTOM_SKIP=(scalp okx)
 | `60-finance` | `fx` · `crypto` · `compound` · `wealth` | Currency converter · crypto prices · compound interest · net worth tracker with history and private mode |
 | `70-okx` | `okx` | Exact realized PnL for any period, equity, greetings and macOS notifications |
 | `80-scalp` | `pairs` · `book` · `tape` · `pos` · `guard` | Best pairs to scalp now · live order book · live tape with delta · fee-aware position size · daily loss / trade limits |
+| `99-phantom` | `phantom` · `phantom update` · `phantom doctor` | All commands in one list · update from GitHub · setup check |
 
 Run any command without arguments (`osint`, `okx`, `wealth`) to see its help.
 
@@ -93,6 +97,15 @@ Set these in `~/.zshrc` **before** the source line:
 
 macOS with zsh (default since Catalina), `python3` and `git` from Xcode Command Line Tools.
 Optional: `nmap` for `scanhome`.
+
+## Update
+
+```zsh
+phantom update     # pulls the latest version from GitHub
+phantom doctor     # checks dependencies, keys and leftovers in ~/.zshrc
+```
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed.
 
 ## Uninstall
 
